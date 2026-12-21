@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080910"><meta name="description" content="A free, private browser toolbox. Fast tools, no accounts, no limits.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>LOCALKIT — Your browser. Your tools.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="noise"></div><div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="boot" id="boot" aria-hidden="true"><div class="boot-mark">LK<span>_</span></div><div class="boot-lines" id="bootLines"></div><div class="boot-progress"><i></i></div><small>INITIALIZING LOCAL ENVIRONMENT</small></div>
+<header class="topbar"><a class="brand" href="#" aria-label="LOCALKIT home"><span class="brand-icon">L<span>K</span></span><span>LOCAL<span class="muted">KIT</span></span></a><div class="top-meta"><span class="live-dot"></span><span>ALL SYSTEMS LOCAL</span><span class="divider-v"></span><span class="version">V 1.0.0</span></div><a class="github-link" href="https://github.com/theoreticalpepe/LOCALKIT" target="_blank" rel="noreferrer">SOURCE <span>↗</span></a></header>
+<main class="shell">
+<section class="hero">
+<div class="eyebrow"><span class="eyebrow-line"></span> THE INTERNET TOOLBOX <span class="eyebrow-tag">01 / 04</span></div>
+<h1>Your browser.<br><span class="gradient-text">Your tools.</span></h1>
+<p class="hero-copy">A precision toolkit for everyday digital work. No accounts. No paywalls. Your files stay on your device.</p>
+<div class="command-wrap" id="commandWrap"><span class="prompt-symbol">›</span><input id="command" type="text" autocomplete="off" spellcheck="false" placeholder="Search tools or type a command..." aria-label="Search tools"><kbd>/</kbd><button id="clearSearch" aria-label="Clear search">×</button></div>
+<div class="command-hint"><span>↵</span> OPEN TOOL <span>↑ ↓</span> NAVIGATE <span>ESC</span> CLEAR</div>
+</section>
+<section class="system-strip"><div><span class="strip-label">ENVIRONMENT</span><strong><i class="tiny-dot"></i> CLIENT-SIDE</strong></div><div><span class="strip-label">PRIVACY</span><strong> <span class="accent">●</span> ZERO UPLOADS</strong></div><div><span class="strip-label">COST</span><strong>ALWAYS FREE</strong></div><div><span class="strip-label">TOOLS ONLINE</span><strong id="toolCount">10 MODULES</strong></div></section>
+<section class="tool-section"><div class="section-head"><div><div class="section-kicker">AVAILABLE MODULES <span>// 001—010</span></div><h2>Choose your utility<span class="cursor-blink">_</span></h2></div><div class="view-label">INDEX <span id="resultCount">10</span></div></div>
+<div class="tool-grid" id="toolGrid">
+<button class="tool-card" data-tool="image"><span class="card-index">01</span><span class="tool-icon">◈</span><span class="tool-name">Image Studio</span><span class="tool-desc">Compress images in your browser</span><span class="card-arrow">↗</span><span class="card-tag">MEDIA</span></button>
+<button class="tool-card" data-tool="json"><span class="card-index">02</span><span class="tool-icon">{ }</span><span class="tool-name">JSON Lab</span><span class="tool-desc">Format, minify and validate JSON</span><span class="card-arrow">↗</span><span class="card-tag">DEVELOPER</span></button>
+<button class="tool-card" data-tool="text"><span class="card-index">03</span><span class="tool-icon">T<span class="icon-small">↵</span></span><span class="tool-name">Text Analyzer</span><span class="tool-desc">Count, transform and inspect text</span><span class="card-arrow">↗</span><span class="card-tag">TEXT</span></button>
+<button class="tool-card" data-tool="password"><span class="card-index">04</span><span class="tool-icon">⌑</span><span class="tool-name">Key Generator</span><span class="tool-desc">Generate secure random passwords</span><span class="card-arrow">↗</span><span class="card-tag">SECURITY</span></button>
+<button class="tool-card" data-tool="base64"><span class="card-index">05</span><span class="tool-icon">⟷</span><span class="tool-name">Base64 Studio</span><span class="tool-desc">Encode and decode Base64 strings</span><span class="card-arrow">↗</span><span class="card-tag">DEVELOPER</span></button>
+<button class="tool-card" data-tool="url"><span class="card-index">06</span><span class="tool-icon">⌁</span><span class="tool-name">URL Encoder</span><span class="tool-desc">Encode or decode URL components</span><span class="card-arrow">↗</span><span class="card-tag">DEVELOPER</span></button>
+<button class="tool-card" data-tool="color"><span class="card-index">07</span><span class="tool-icon">◉</span><span class="tool-name">Color Contrast</span><span class="tool-desc">Inspect colors and WCAG contrast</span><span class="card-arrow">↗</span><span class="card-tag">DESIGN</span></button>
+<button class="tool-card" data-tool="uuid"><span class="card-index">08</span><span class="tool-icon">⌘</span><span class="tool-name">UUID Forge</span><span class="tool-desc">Create cryptographically random UUIDs</span><span class="card-arrow">↗</span><span class="card-tag">DEVELOPER</span></button>
+<button class="tool-card" data-tool="hash"><span class="card-index">09</span><span class="tool-icon">#</span><span class="tool-name">Hash Generator</span><span class="tool-desc">Create SHA-256 hashes locally</span><span class="card-arrow">↗</span><span class="card-tag">SECURITY</span></button>
+<button class="tool-card" data-tool="qr"><span class="card-index">10</span><span class="tool-icon">▦</span><span class="tool-name">QR Generator</span><span class="tool-desc">Create a QR code from text or URL</span><span class="card-arrow">↗</span><span class="card-tag">UTILITY</span></button>
+</div><div class="empty-state" id="emptyState" hidden>NO MATCHING MODULES FOUND<span>_</span></div></section>
+<section class="privacy-panel"><div class="privacy-symbol">◉</div><div><div class="section-kicker">BUILT DIFFERENTLY</div><h3>Your data doesn't leave your device.</h3><p>LOCALKIT runs tools directly in your browser. Files and text you process are not sent to a server by LOCALKIT.</p></div><div class="privacy-stamp">LOCAL<br>BY DESIGN</div></section>
+<footer><span>© 2026 LOCALKIT</span><span>BUILT FOR THE OPEN INTERNET <i>✳</i></span><span><a href="https://github.com/theoreticalpepe/LOCALKIT">OPEN SOURCE ↗</a></span></footer>
+</main>
+<div class="modal-backdrop" id="modalBackdrop" hidden><section class="tool-window" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><header class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span id="windowCategory">MODULE / 001</span><button id="closeModal" aria-label="Close tool">×</button></header><div class="window-content"><div class="window-title-row"><div><div class="section-kicker" id="modalKicker">LOCAL MODULE</div><h2 id="modalTitle">Tool name</h2><p id="modalDescription"></p></div><span class="window-mark">LK<span>_</span></span></div><div id="toolBody"></div></div></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
