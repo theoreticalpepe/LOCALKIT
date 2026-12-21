@@ -24,6 +24,20 @@ jobs:
         run: node --check app.js
       - name: Validate web app manifest
         run: node -e "JSON.parse(require('fs').readFileSync('manifest.webmanifest','utf8')); console.log('Manifest valid')"
+      - name: Validate required modules and page cards
+        run: |
+          node - <<'NODE'
+          const fs = require('fs');
+          const js = fs.readFileSync('app.js','utf8');
+          const html = fs.readFileSync('index.html','utf8');
+          const ids = ['image','json','text','password','base64','url','color','uuid','hash','qr','pdf','markdown','csv','svg'];
+          for (const id of ids) {
+            if (!js.includes(id+':{name:')) throw new Error('Missing module: '+id);
+            if (!html.includes('data-tool="'+id+'"')) throw new Error('Missing UI card: '+id);
+          }
+          for (const f of ['styles.css','sw.js','icon.svg','manifest.webmanifest']) if (!fs.existsSync(f)) throw new Error('Missing '+f);
+          console.log('14 tool modules and UI cards verified');
+          NODE
       - name: Check required app files
         run: |
           test -s index.html
